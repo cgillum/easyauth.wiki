@@ -3,10 +3,10 @@
 ## Runtime API Reference
 When Easy Auth is enabled, a REST API is created on your web app (or function app) which allows you to interact with the Easy Auth runtime to do things like login, logout, get information about the current user, refresh tokens, etc. These REST APIs exist under the **{site-url}/.auth** URL prefix. See the sections below for more details.
 
-* [[Login (/.auth/login/{provider})|Login]]
-* [[Logout (/.auth/logout)|Logout]]
-* [[Token Refresh (/.auth/refresh)|Token-Refresh]]
-* [[User Info (/.auth/me)|User-Info]]
+* [[Login]]
+* [[Logout]]
+* [[Token Refresh]]
+* [[User Info]]
 
 ## Admin API Reference
 The Admin APIs are settings that can be accessed using Azure Resource Manager APIs.
