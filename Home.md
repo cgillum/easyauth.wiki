@@ -14,10 +14,11 @@ The Admin APIs are settings that can be accessed using Azure Resource Manager AP
 * [[Site Auth Settings]]
 
 ## Diagnostics
-Informational, warning, and error messages are written by the Easy Auth module to the web app's application logs. These are critical for diagnosing common problems, such as login failures.
+Informational, warning, and error messages are written by the Easy Auth module to the web app's application logs. These are critical for diagnosing common problems, such as login failures. The module also writes various status codes which can be useful for diagnosing issues.
 
 * [[Application Logging]]
 * [[Failed Request Tracing (FREB)|FREB]]
+* [[HTTP Status Codes]]
 
 ## FAQ
 Common questions and issues that Easy Auth users often have when using the feature.
