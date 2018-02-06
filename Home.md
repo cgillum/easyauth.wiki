@@ -8,10 +8,11 @@ When Easy Auth is enabled, a REST API is created on your web app (or function ap
 * [[Token Refresh]]
 * [[User Info]]
 
-## Admin API Reference
-The Admin APIs are settings that can be accessed using Azure Resource Manager APIs.
+## Configuration Reference
+Reference for configuring the runtime behavior
 
-* [[Site Auth Settings]]
+* [[Admin API Settings]]
+* [[Advanced Application Settings]]
 
 ## Diagnostics
 Informational, warning, and error messages are written by the Easy Auth module to the web app's application logs. These are critical for diagnosing common problems, such as login failures. The module also writes various status codes which can be useful for diagnosing issues.
