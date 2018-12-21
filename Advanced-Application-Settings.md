@@ -13,4 +13,4 @@ This page describes settings that are not included in the Azure Resource Managem
 | WEBSITE_AUTH_TOKEN_REFRESH_HOURS |||
 | WEBSITE_AUTH_TRACE_LEVEL |||
 | WEBSITE_AUTH_VALIDATE_NONCE |||
-| WEBSITE_WARMUP_PATH |||
+| WEBSITE_WARMUP_PATH | Any relative URL path | This setting is intended for use when an unauthenticated client, such as Azure Traffic Manager or Azure App Service's **Always On** feature, needs to access a specific path in the web app without requiring authentication. When set, any HTTP requests to the specified URL path will *not* be rejected by Easy Auth, regardless of the specified rules for unauthenticated clients. |
