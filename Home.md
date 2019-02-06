@@ -7,7 +7,7 @@ When Easy Auth is enabled, a REST API is created on your web app (or function ap
 * [[Logout]]
 * [[Token Refresh]]
 * [[User Info]]
-* [[HTTP Headers]]
+* [[Custom HTTP Headers]]
 
 ## Configuration Reference
 Reference for configuring the runtime behavior
