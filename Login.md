@@ -40,7 +40,16 @@ The following query string parameters are supported for Azure AD logins. Full do
 | p=*b2c_policy* | The name of the Azure AD B2C policy to execute. This setting only applies to Azure AD B2C tenants. |
 
 ## Microsoft Account
-TODO
+The following query string parameters are supported for legacy Microsoft Account (a.k.a. Live SDK) logins. Note that legacy Microsoft Accounts are no longer supported by Microsoft and official documentation is no longer available. Instead, Microsoft is encouraging all developers to use the new "converged" Azure Active Directory / Microsoft Account applications for any new apps targeting consumers.
+
+I currently use internet archives to lookup the old documentation. For example: https://web.archive.org/web/20140806225539/http://msdn.microsoft.com/en-us/library/hh826528.aspx
+
+| Query String Param | Description |
+| --- | --- |
+| scope=*list* | A space-separated list of OAuth 2.0 scopes supported by Live SDK sign-in. The most common values are `wl.offline_access` (required for refresh tokens), `wl.signin`, and `wl.basic`. If no values are specified, `wl.basic` is assumed. |
+| display | The display type to be used for the authorization page. Valid values are: <ul><li> `page`: For use in a Web browser (Web apps)</li><li>`popup`: Displays a login prompt as a popup window (also for use in a Web browser)</li><li>`touch`: For use in client applications on phones and tablets</li><li>`none`: No UI is displayed.</li></ul> |
+| locale=*locale* | A market string that determines how the consent UI is localized. For example, `en` for English, `ja` for Japanese, etc. If the value of this parameter is missing or is not valid, a market value is determined by using an internal algorithm. |
+| login_hint=*email* | The email address to pre-populate in the authorization page. |
 
 ## Google
 TODO
