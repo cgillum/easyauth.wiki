@@ -31,6 +31,7 @@ This generally means that the authenticated user was denied access to a particul
 * **403.70**: The AJAX request failed because the cookie-based authentication session has expired.
 * **403.76**: The request was rejected due to a user-defined authorization rule (e.g. Azure AD security group restrictions or URL authorization rules).
 * **403.80**: The token refresh operation failed because no refresh token was found in the token store.
+* **403.81**: The refresh operation failed because the identity provider rejected the refresh request.
 
 ## HTTP 500
 This generally means an internal error occurred in the module that is not necessarily the fault of the end user. This could be caused by invalid module configuration or unhandled exceptions. Details can be found in the application logs.
